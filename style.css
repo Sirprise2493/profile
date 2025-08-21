@@ -1,0 +1,68 @@
+body {
+  background-color: burlywood;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  line-height: 7mm;
+}
+
+h1 {
+  color: darkgreen;
+  font-size: xx-large;
+}
+h2 {
+  color: darkgreen;
+  font-size: x-large;
+}
+
+img {
+  width: 150px;
+  height: 200px;
+  border-radius: 50%;
+  box-shadow: 10px 15px 8px rgba(0,0,0,0.9);
+}
+
+img:hover {
+  transform: scale(1.1);
+  box-shadow: 13px 18px 11px rgba(0,0,0,0.9);
+  filter: brightness(1.1);
+}
+
+#red {
+  color: red;
+}
+
+.btn-link {
+  color: blueviolet;
+}
+
+.btn-link:hover {
+  background-color: chocolate;
+  color: darkmagenta;
+}
+
+.container {
+  width: 900px;
+  margin-left: 100px;
+}
+
+
+.list-link {
+  list-style: none;
+  padding-left: 0px;
+  margin-top: 30px;
+}
+
+.list-link > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.circle-img {
+  padding-left: 50px;
+  margin-top: 70px;
+}
+
+.profile-text {
+  text-align: left;
+  margin-top: 80px;
+}

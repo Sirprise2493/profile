@@ -1,0 +1,36 @@
+@media (max-width: 900px) {
+  /* For a screen < 900px, this CSS will be read */
+  .container {
+    width: 800px;
+  }
+}
+@media (max-width: 800px) {
+
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: 600px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 400px;
+  }
+}
+
+@media (max-width: 400px) {
+  .container {
+    width: 300px;
+  }
+}
